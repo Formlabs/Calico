@@ -1,0 +1,38 @@
+{
+    "tasks": [
+        {
+            "task": "HeaterInit",
+            "heater_ambient_offset_C": 30,
+            "heater_filter_cutoff_Hz": 0.1,
+            "heater_i_limits": [
+                0,
+                25
+            ],
+            "heater_kd": 0,
+            "heater_ki": 0,
+            "heater_kp": 50,
+            "heater_max_overshoot_C": 10,
+            "heater_sample_rate_Hz": 1,
+            "heater_shutoff_temperature_C": 90,
+            "heater_temperature_limits_C": [
+                0,
+                80
+            ],
+            "maximum_plausible_reading_C": 150,
+            "minimum_plausible_reading_C": 1,
+            "reading_timeout_s": 20,
+            "resin_filter_cutoff_Hz": 0.03,
+            "resin_i_limits": [
+                0,
+                50
+            ],
+            "resin_kd": 0,
+            "resin_ki": 0.07,
+            "resin_kp": 15,
+            "resin_max_error_accumulation_C": 1,
+            "resin_max_overshoot_C": 5,
+            "resin_sample_rate_Hz": 0.2,
+            "resin_shutoff_temperature_C": 60
+        }
+    ]
+}

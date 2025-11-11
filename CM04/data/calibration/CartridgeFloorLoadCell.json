@@ -1,0 +1,48 @@
+{
+    "CreationInfo": {
+        "DataVersion": null,
+        "Date": "Mon Mar 21 17:52:07 2022",
+        "Operator": "RobertGambee",
+        "Serial": "PerpetualOyster",
+        "SoftwareVersion": ""
+    },
+    "CartridgeFloors": [
+        {
+            "CalibrationPoints": [
+                {
+                    "CartridgeID": "0",
+                    "CartridgeWeight_g": 0,
+                    "LoadCellResponse": 1000,
+                    "Temperature_C": 25
+                },
+                {
+                    "CartridgeID": "0",
+                    "CartridgeWeight_g": 1000,
+                    "LoadCellResponse": 101000,
+                    "Temperature_C": 25
+                }
+            ],
+            "Gain_g_per_count": 0.01,
+            "Offset_g": -10
+        },
+        {
+            "CalibrationPoints": [
+                {
+                    "CartridgeID": "1",
+                    "CartridgeWeight_g": 0,
+                    "LoadCellResponse": 1000,
+                    "Temperature_C": 25
+                },
+                {
+                    "CartridgeID": "1",
+                    "CartridgeWeight_g": 1000,
+                    "LoadCellResponse": 101000,
+                    "Temperature_C": 25
+                }
+            ],
+            "Gain_g_per_count": 0.01,
+            "Offset_g": -10
+        }
+    ],
+    "version": "0.0.0"
+}

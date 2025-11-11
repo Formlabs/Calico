@@ -1,0 +1,12 @@
+{
+    "CalibrationTemp_C": 24.345000000000006,
+    "CreationInfo": {
+        "DataVersion": null,
+        "Date": "Mon Nov 23 20:03:54 2020",
+        "Operator": "AlecRudd",
+        "Serial": "BaroqueTigon",
+        "SoftwareVersion": "local (alecrudd@8d8aea5a9*)"
+    },
+    "SanicDistanceToFilmPlane_mm": 74.45346666666666,
+    "version": "2.0.0-76d8f80e2*"
+}

@@ -1,0 +1,11 @@
+{
+    "CreationInfo": {
+        "DataVersion": null,
+        "Date": "Wed Aug  5 14:43:02 2020",
+        "Operator": "KateLarson",
+        "Serial": "F3L-DVT007",
+        "SoftwareVersion": "local (rdlarkins@1a89068)"
+    },
+    "ZSensorPosition_mm": 259.8,
+    "version": "0.0.0-1a89068"
+}

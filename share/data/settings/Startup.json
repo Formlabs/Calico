@@ -1,0 +1,778 @@
+{
+    "tasks": [
+        {
+            "comment": "These are the limitations of the task engine -- tasks are incapable of handling options outside this list. If it is not specified here, it is assumed to handle all resolution response options.",
+            "task": "ConfigureResolutions",
+            "set_default": true,
+            "resolutions": [
+                {
+                    "error_name": "Backlight::WARNING_OVERTEMP",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Backlight::THERMISTOR_OPEN",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Backlight::THERMISTOR_SHORT",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "BacklightError::CANNOT_COMMUNICATE",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "BacklightError::CANNOT_GET_TEMPERATURE",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Backlight::NOT_INITIALIZED",
+                    "resolution_options": [
+                        "DISABLE",
+                        "ABORT"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Camera::ACQUIRE_FAILED",
+                    "resolution_options": [
+                        "SKIP",
+                        "DISABLE"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Camera::PHOTO_CAPTURE_FAILED",
+                    "resolution_options": [
+                        "SKIP",
+                        "DISABLE"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Camera::PRINT_DIRECTORY_NOT_FOUND",
+                    "resolution_options": [
+                        "SKIP",
+                        "ABORT"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Camera::START_STREAM_FAILED",
+                    "resolution_options": [
+                        "SKIP",
+                        "ABORT"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Camera::START_RECORDING_FAILED",
+                    "resolution_options": [
+                        "SKIP",
+                        "ABORT"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Display::FAILED_LOAD_IMAGE",
+                    "resolution_options": [
+                        "ABORT"
+                    ]
+                },
+                {
+                    "error_name": "Display::LPU_LIFETIME_EXCEEDED",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Heater::RESIN_TEMPERATURE_OVERSHOOT",
+                    "resolution_options": [
+                        "SKIP",
+                        "DISABLE"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Heater::TEMPERATURE_OVERSHOOT",
+                    "resolution_options": [
+                        "SKIP",
+                        "DISABLE"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "MCU::VERIFY_GPIO_FAILED",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP",
+                        "RETRY"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "MCU::NOT_INITIALIZED",
+                    "resolution_options": [
+                        "DISABLE",
+                        "ABORT"
+                    ]
+                },
+                {
+                    "error_name": "MCU::STATUS_TIMEOUT",
+                    "resolution_options": [
+                        "DISABLE",
+                        "ABORT"
+                    ]
+                },
+                {
+                    "error_name": "Heater::RESIN_TEMPERATURE_STALE_PREPRINT",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Heater::HEATER_TEMPERATURE_STALE_PREPRINT",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Heater::HEATER_OVER_CURRENT_PREPRINT",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Heater::TIMEOUT",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Heater::HEATING_PREPRINT",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Heater::RESIN_TEMPERATURE_STALE",
+                    "resolution_options": [
+                        "DISABLE",
+                        "ABORT",
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Heater::HEATER_TEMPERATURE_STALE",
+                    "resolution_options": [
+                        "DISABLE",
+                        "ABORT",
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Heater::HEATER_OVER_CURRENT",
+                    "resolution_options": [
+                        "DISABLE",
+                        "ABORT",
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "CM4::NOT_INITIALIZED",
+                    "resolution_options": [
+                        "DISABLE",
+                        "ABORT"
+                    ]
+                },
+                {
+                    "error_name": "Dispenser::NOT_ENOUGH_READINGS_BUFFERED",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP",
+                        "DISABLE"
+                    ]
+                },
+                {
+                    "error_name": "Dispenser::TANK_OVERFILLED",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP",
+                        "RETRY"
+                    ]
+                },
+                {
+                    "error_name": "Dispenser::FAILED_TO_FILL_TANK",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Dispenser::FILLING_TANK_PREPRINT",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Dispenser::OPEN_MATERIAL_LOW_RESIN",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Dispenser::CARTRIDGE_EMPTY",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Dispenser::CARTRIDGE_0_EMPTY",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Dispenser::CARTRIDGE_1_EMPTY",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Dispenser::CARTRIDGE_LOW_FLOW",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Dispenser::CARTRIDGE_0_LOW_FLOW",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Dispenser::CARTRIDGE_1_LOW_FLOW",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Dispenser::NOT_ENOUGH_RESIN_TO_FINISH_PRINT",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP",
+                        "DISABLE"
+                    ]
+                },
+                {
+                    "error_name": "Print::USER_PAUSED",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Print::FIT_TUNING_MISMATCH",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Print::NOT_ENOUGH_SPACE_TO_PRINT",
+                    "resolution_options": [
+                        "ABORT"
+                    ]
+                },
+                {
+                    "error_name": "MCU::FIRMWARE_CHECK_FAILED",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP",
+                        "RETRY"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "MCU::LED_FAN_FAILED",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP",
+                        "RETRY"
+                    ]
+                },
+                {
+                    "error_name": "MCU::LCD_FAN_FAILED",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP",
+                        "RETRY"
+                    ]
+                },
+                {
+                    "error_name": "MCU::PSU_FAN_FAILED",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP",
+                        "RETRY"
+                    ]
+                },
+                {
+                    "error_name": "MCU::OVERVOLTAGE_5V",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "MCU::UNDERVOLTAGE_5V",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "MCU::OVERVOLTAGE_12V",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "MCU::UNDERVOLTAGE_12V",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "MCU::OVERVOLTAGE_48V",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "MCU::UNDERVOLTAGE_48V",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "Consumables::CARTRIDGE_MISSING_DURING_GRACE_PERIOD",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ],
+                    "auto_response": "SKIP",
+                    "notification_options": [
+                        "OK"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::CARTRIDGE_MISSING_AFTER_GRACE_PERIOD",
+                    "resolution_options": [
+                        "ABORT"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::CARTRIDGE_WRONG_MATERIAL",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::CARTRIDGE_LIFETIME_EXCEEDED",
+                    "resolution_options": [
+                        "ABORT"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::CARTRIDGE_0_WRONG_MATERIAL",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::CARTRIDGE_0_LIFETIME_EXCEEDED",
+                    "resolution_options": [
+                        "ABORT"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::CARTRIDGE_1_WRONG_MATERIAL",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::CARTRIDGE_1_LIFETIME_EXCEEDED",
+                    "resolution_options": [
+                        "ABORT"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::TANK_MISSING_DURING_GRACE_PERIOD",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ],
+                    "auto_response": "SKIP",
+                    "notification_options": [
+                        "OK"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::TANK_MISSING_AFTER_GRACE_PERIOD",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::TANK_WRONG_MATERIAL",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::TANK_LIFETIME_EXCEEDED",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::BP_DETECT_FAILED",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::TANK_UNLATCHED",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP",
+                        "DISABLE"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::TANK_MISMATCH",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "ResinPump::PUMP_FIRMWARE_UPDATE_FAILED",
+                    "resolution_options": [
+                        "ABORT",
+                        "RETRY"
+                    ]
+                },
+                {
+                    "error_name": "ResinPump::PUMP_NOT_CONNECTED",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "ResinPump::PUMP_CONTAINER_EMPTY",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                },
+                {
+                    "error_name": "ResinPump::PUMP_12_VOLT_RAIL_BAD",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "ResinPump::PUMP_24_VOLT_RAIL_BAD",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "DrainCartridge::TANK_OVERFLOW_RISK",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "DrainCartridge::RESIN_SPLASH_RISK",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::RESIN_PUMP_CARD_LIFETIME_EXCEEDED",
+                    "resolution_options": [
+                        "ABORT"
+                    ]
+                },
+                {
+                    "error_name": "Consumables::RESIN_PUMP_CARD_WRONG_MATERIAL",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "SLAConsumables::TANK_METADATA_MISMATCH",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "SLAConsumables::CARTRIDGE_0_METADATA_MISMATCH",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "SLAConsumables::CARTRIDGE_1_METADATA_MISMATCH",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "SLAConsumables::CARTRIDGE_METADATA_MISMATCH_UNUSED_TANK",
+                    "resolution_options": [
+                        "ABORT"
+                    ]
+                },
+                {
+                    "error_name": "SLAConsumables::CARTRIDGE_METADATA_MISMATCH",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "SLAConsumables::RESIN_PUMP_CARD_METADATA_MISMATCH",
+                    "resolution_options": [
+                        "ABORT",
+                        "SKIP"
+                    ]
+                },
+                {
+                    "error_name": "MCU::WAIT_FOR_AXIS_STOP_SYNC_TIMEOUT",
+                    "resolution_options": [
+                        "ABORT"
+                    ]
+                },
+                {
+                    "error_name": "DebrisDetection::DETECTED_Z_FORCE_DELTA",
+                    "resolution_options": [
+                        "SKIP"
+                    ],
+                    "notification_options": [
+                        "OK"
+                    ],
+                    "auto_response": "SKIP"
+                }
+            ]
+        },
+        {
+            "task": "LinuxInit"
+        },
+        {
+            "task": "LoadMachineTypeId"
+        },
+        {
+            "task": "RetryUntilSuccessful",
+            "tasks": [
+                {
+                    "task": "ExecuteResetMobo",
+                    "capture_output": false,
+                    "check": false
+                },
+                {
+                    "task": "Dwell",
+                    "duration_s": 5
+                },
+                {
+                    "task": "MCUInit"
+                }
+            ],
+            "num_attempts": 3
+        },
+        {
+            "task": "RunSettingsFile",
+            "filename": "LevelSense.json"
+        },
+        {
+            "task": "DispenserCloseValves"
+        },
+        {
+            "task": "RunSettingsFile",
+            "filename": "Motors.json"
+        },
+        {
+            "task": "DisableFeature",
+            "feature": "cover_interlock"
+        },
+        {
+            "task": "DisableFeature",
+            "feature": "tank_check"
+        },
+        {
+            "task": "DisableFeature",
+            "feature": "voltage_check"
+        },
+        {
+            "task": "DisableFeature",
+            "feature": "fan_check"
+        },
+        {
+            "task": "DisableFeature",
+            "feature": "bp_check"
+        },
+        {
+            "task": "DisableFeature",
+            "feature": "Leveling"
+        },
+        {
+            "task": "DisableFeature",
+            "feature": "consumables"
+        },
+        {
+            "task": "DisableFeature",
+            "feature": "backlight_fan"
+        },
+        {
+            "task": "LoadZLimit"
+        },
+        {
+            "task": "DisplayInit"
+        },
+        {
+            "task": "RunSettingsFile",
+            "filename": "DisplayOrientation.json"
+        },
+        {
+            "task": "BacklightInit",
+            "backlight_revision": "CLERK"
+        },
+        {
+            "task": "MCUSetForceCalibration"
+        },
+        {
+            "task": "RunSettingsFile",
+            "filename": "Homing.json"
+        },
+        {
+            "comment": "Check Formlabs software validity",
+            "task": "CryptoIsValidFormlabsMachineWithExceptions"
+        }
+    ]
+}

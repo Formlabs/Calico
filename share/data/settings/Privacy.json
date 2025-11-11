@@ -1,0 +1,8 @@
+{
+    "AllowDashboardRegistration": true,
+    "AllowDataCollection": true,
+    "AllowPrintImageCollection": true,
+    "CreatedAt": "2025-05-23T13:43:52.130",
+    "RemoteAssistEnabled": true,
+    "RemotePrintEnabled": true
+}

@@ -1,0 +1,49 @@
+{
+  "tasks": [
+    {
+      "comment": "Sets register settings for DRV8434 driver for Z motor",
+      "task": "MCUSetAxisConfig",
+      "axis": "Z",
+      "config": {
+        "DECAY": 7,
+        "TOFF": 0,
+        "EN_OUT": 1,
+        "MICROSTEP_MODE": 6,
+        "SPI_STEP": 0,
+        "SPI_DIR": 0,
+        "STEP": 0,
+        "DIR": 0,
+        "OTW_REP": 1,
+        "OTSD_MODE": 1,
+        "OCP_MODE": 0,
+        "LOCK": 3,
+        "CLR_FLT": 1,
+        "STL_REP": 0,
+        "EN_STL": 0,
+        "STL_LRN": 0,
+        "STALL_TH": 3,
+        "TRQ_SCALE": 0,
+        "RC_RIPPLE": 0,
+        "EN_SSC": 1,
+        "OL_MODE": 0,
+        "EN_OL": 0,
+        "TRQ_DAC": 9
+      }
+    },
+    {
+      "task": "Dwell",
+      "duration_s": 0.5,
+      "comment": "Dwell between motor config setting updates -- we can't poll for this."
+    },
+    {
+      "comment": "Set default Z axis speed/accel/jerk/current",
+      "task": "MCUConfigureAxis",
+      "axis": "Z",
+      "microsteps_per_mm": 800,
+      "default_velocity_mmps": 20,
+      "default_accel_mmps2": 200,
+      "default_jerk_mmps3": 1e9,
+      "default_run_current_amps": 1.0
+    }
+  ]
+}

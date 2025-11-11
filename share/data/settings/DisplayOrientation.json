@@ -1,0 +1,8 @@
+{
+    "tasks": [
+        {
+            "task": "DisplaySetOrientation",
+            "flip_y": true
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+  "CreationInfo": {
+    "DataVersion": null,
+    "Date": "Mon Mar 21 17:52:07 2022",
+    "Operator": "RobertGambee",
+    "Serial": "FRML-4-0",
+    "SoftwareVersion": ""
+  },
+  "BacklightPower_mWpcm2": 61.4,
+  "PrinterIrradianceEfficiency_ratio": 1.0,
+  "LPUBurnInAtCalibration": false,
+  "BLUIrradianceCalibratedByGantry": false,
+  "LCDTransmission_ratio": 0.0991
+}

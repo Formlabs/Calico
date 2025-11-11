@@ -1,0 +1,37 @@
+{
+    "tasks": [
+        {
+            "task": "ResinManagementWorkerInit",
+            "sensor_sample_interval_s": 0.1
+        },
+        {
+            "task": "ResinLevelSensorCalibrate"
+        },
+        {
+            "task": "ResinLevelSensorConfigure",
+            "filter_minimum_readings": 10,
+            "filter_window_s": 30,
+            "height_to_volume_factor_mLpmm": 62,
+            "maximum_time_of_flight_standard_deviation": 2000,
+            "minimum_signal_quality": 1,
+            "maximum_staleness_s": 5,
+            "build_platform_area_mLpmm": 26.65
+        },
+        {
+            "task": "CartridgeLoadCellCalibrate",
+            "cartridge_index": 0
+        },
+        {
+            "task": "CartridgeLoadCellConfigure",
+            "cartridge_index": 0
+        },
+        {
+            "task": "ResinPumpInit",
+            "serial_port": "/dev/ttyResinPump",
+            "dfu_path": "/dev/dfuResinPump",
+            "baud_rate": 115200,
+            "serial_timeout_s": 1,
+            "eeprom_flush_interval_s": 300
+        }
+    ]
+}

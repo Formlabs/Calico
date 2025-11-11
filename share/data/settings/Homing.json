@@ -1,0 +1,9 @@
+{
+    "tasks": [
+        {
+            "comment": "Run Z Homing",
+            "task": "RunSettingsFile",
+            "filename": "HomingZ.json"
+        }
+    ]
+}

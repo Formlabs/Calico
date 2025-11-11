@@ -1,0 +1,610 @@
+{
+    "CreationInfo": {
+        "DataVersion": null,
+        "Date": "2025-07-16T11:01:41.261067",
+        "Operator": "User",
+        "Serial": "None",
+        "SoftwareVersion": "0.0.0"
+    },
+    "GainQuadratic_N_per_count2": 0.0,
+    "GainLinear_N_per_count": 0.000356,
+    "Offset_N": 44.2,
+    "SquishDirection": {
+        "Press": [
+            {
+                "GaugeForce_N": 2.533333333333333,
+                "SensorReading_counts": -382839,
+                "ZPosition_mm": 208.35
+            },
+            {
+                "GaugeForce_N": 7.266666666666667,
+                "SensorReading_counts": -369644,
+                "ZPosition_mm": 208.3
+            },
+            {
+                "GaugeForce_N": 9.466666666666667,
+                "SensorReading_counts": -363151,
+                "ZPosition_mm": 208.25
+            },
+            {
+                "GaugeForce_N": 2.9333333333333336,
+                "SensorReading_counts": -381597,
+                "ZPosition_mm": 208.2
+            },
+            {
+                "GaugeForce_N": 5.599999999999999,
+                "SensorReading_counts": -374233,
+                "ZPosition_mm": 208.15
+            },
+            {
+                "GaugeForce_N": 6.8,
+                "SensorReading_counts": -371073,
+                "ZPosition_mm": 208.1
+            },
+            {
+                "GaugeForce_N": 8.666666666666666,
+                "SensorReading_counts": -365610,
+                "ZPosition_mm": 208.05
+            },
+            {
+                "GaugeForce_N": 11.666666666666666,
+                "SensorReading_counts": -357404,
+                "ZPosition_mm": 208
+            },
+            {
+                "GaugeForce_N": 16.066666666666666,
+                "SensorReading_counts": -344834,
+                "ZPosition_mm": 207.95
+            },
+            {
+                "GaugeForce_N": 20.8,
+                "SensorReading_counts": -331609,
+                "ZPosition_mm": 207.9
+            },
+            {
+                "GaugeForce_N": 27.400000000000002,
+                "SensorReading_counts": -312992,
+                "ZPosition_mm": 207.85
+            },
+            {
+                "GaugeForce_N": 35.06666666666667,
+                "SensorReading_counts": -291468,
+                "ZPosition_mm": 207.8
+            },
+            {
+                "GaugeForce_N": 42.93333333333334,
+                "SensorReading_counts": -269744,
+                "ZPosition_mm": 207.75
+            },
+            {
+                "GaugeForce_N": 51.73333333333333,
+                "SensorReading_counts": -244783,
+                "ZPosition_mm": 207.7
+            },
+            {
+                "GaugeForce_N": 61.333333333333336,
+                "SensorReading_counts": -217860,
+                "ZPosition_mm": 207.65
+            },
+            {
+                "GaugeForce_N": 71.2,
+                "SensorReading_counts": -190199,
+                "ZPosition_mm": 207.6
+            },
+            {
+                "GaugeForce_N": 81.93333333333334,
+                "SensorReading_counts": -160157,
+                "ZPosition_mm": 207.55
+            },
+            {
+                "GaugeForce_N": 93.86666666666667,
+                "SensorReading_counts": -126495,
+                "ZPosition_mm": 207.5
+            },
+            {
+                "GaugeForce_N": 107.86666666666667,
+                "SensorReading_counts": -87375,
+                "ZPosition_mm": 207.45
+            },
+            {
+                "GaugeForce_N": 122.93333333333334,
+                "SensorReading_counts": -45343,
+                "ZPosition_mm": 207.4
+            },
+            {
+                "GaugeForce_N": 137.93333333333334,
+                "SensorReading_counts": -3038,
+                "ZPosition_mm": 207.35
+            },
+            {
+                "GaugeForce_N": 153.20000000000002,
+                "SensorReading_counts": 39994,
+                "ZPosition_mm": 207.3
+            },
+            {
+                "GaugeForce_N": 168.13333333333333,
+                "SensorReading_counts": 81734,
+                "ZPosition_mm": 207.25
+            },
+            {
+                "GaugeForce_N": 183.5333333333333,
+                "SensorReading_counts": 124568,
+                "ZPosition_mm": 207.2
+            },
+            {
+                "GaugeForce_N": 198.4,
+                "SensorReading_counts": 166264,
+                "ZPosition_mm": 207.15
+            },
+            {
+                "GaugeForce_N": 213.9333333333333,
+                "SensorReading_counts": 209816,
+                "ZPosition_mm": 207.1
+            }
+        ],
+        "Release": [
+            {
+                "GaugeForce_N": 191.26666666666665,
+                "SensorReading_counts": 146170,
+                "ZPosition_mm": 207.15
+            },
+            {
+                "GaugeForce_N": 164.6,
+                "SensorReading_counts": 71145,
+                "ZPosition_mm": 207.2
+            },
+            {
+                "GaugeForce_N": 137.8,
+                "SensorReading_counts": -3934,
+                "ZPosition_mm": 207.25
+            },
+            {
+                "GaugeForce_N": 112.66666666666667,
+                "SensorReading_counts": -74556,
+                "ZPosition_mm": 207.3
+            },
+            {
+                "GaugeForce_N": 88.60000000000001,
+                "SensorReading_counts": -141864,
+                "ZPosition_mm": 207.35
+            },
+            {
+                "GaugeForce_N": 68.2,
+                "SensorReading_counts": -199560,
+                "ZPosition_mm": 207.4
+            },
+            {
+                "GaugeForce_N": 51.0,
+                "SensorReading_counts": -247585,
+                "ZPosition_mm": 207.45
+            },
+            {
+                "GaugeForce_N": 36.86666666666667,
+                "SensorReading_counts": -287675,
+                "ZPosition_mm": 207.5
+            },
+            {
+                "GaugeForce_N": 24.53333333333333,
+                "SensorReading_counts": -321820,
+                "ZPosition_mm": 207.55
+            },
+            {
+                "GaugeForce_N": 19.466666666666665,
+                "SensorReading_counts": -336496,
+                "ZPosition_mm": 207.6
+            },
+            {
+                "GaugeForce_N": 14.333333333333334,
+                "SensorReading_counts": -350673,
+                "ZPosition_mm": 207.65
+            },
+            {
+                "GaugeForce_N": 9.4,
+                "SensorReading_counts": -364097,
+                "ZPosition_mm": 207.7
+            },
+            {
+                "GaugeForce_N": 6.266666666666667,
+                "SensorReading_counts": -373341,
+                "ZPosition_mm": 207.75
+            },
+            {
+                "GaugeForce_N": 2.533333333333333,
+                "SensorReading_counts": -382740,
+                "ZPosition_mm": 207.8
+            },
+            {
+                "GaugeForce_N": 0.0,
+                "SensorReading_counts": -389899,
+                "ZPosition_mm": 207.85
+            }
+        ]
+    },
+    "PeelDirection": {
+        "Press": [
+            {
+                "GaugeForce_N": -3.0666666666666664,
+                "SensorReading_counts": -399155,
+                "ZPosition_mm": 217.55
+            },
+            {
+                "GaugeForce_N": -5.733333333333333,
+                "SensorReading_counts": -406851,
+                "ZPosition_mm": 217.6
+            },
+            {
+                "GaugeForce_N": -8.0,
+                "SensorReading_counts": -413062,
+                "ZPosition_mm": 217.65
+            },
+            {
+                "GaugeForce_N": -6.066666666666666,
+                "SensorReading_counts": -407641,
+                "ZPosition_mm": 217.7
+            },
+            {
+                "GaugeForce_N": -8.4,
+                "SensorReading_counts": -414151,
+                "ZPosition_mm": 217.75
+            },
+            {
+                "GaugeForce_N": -11.266666666666666,
+                "SensorReading_counts": -421983,
+                "ZPosition_mm": 217.8
+            },
+            {
+                "GaugeForce_N": -13.066666666666668,
+                "SensorReading_counts": -427358,
+                "ZPosition_mm": 217.85
+            },
+            {
+                "GaugeForce_N": -14.466666666666669,
+                "SensorReading_counts": -431326,
+                "ZPosition_mm": 217.9
+            },
+            {
+                "GaugeForce_N": -16.133333333333336,
+                "SensorReading_counts": -436176,
+                "ZPosition_mm": 217.95
+            },
+            {
+                "GaugeForce_N": -17.733333333333334,
+                "SensorReading_counts": -440404,
+                "ZPosition_mm": 218
+            },
+            {
+                "GaugeForce_N": -19.533333333333335,
+                "SensorReading_counts": -445428,
+                "ZPosition_mm": 218.05
+            },
+            {
+                "GaugeForce_N": -21.133333333333333,
+                "SensorReading_counts": -450077,
+                "ZPosition_mm": 218.1
+            },
+            {
+                "GaugeForce_N": -23.0,
+                "SensorReading_counts": -454976,
+                "ZPosition_mm": 218.15
+            },
+            {
+                "GaugeForce_N": -24.933333333333334,
+                "SensorReading_counts": -460942,
+                "ZPosition_mm": 218.2
+            },
+            {
+                "GaugeForce_N": -27.066666666666666,
+                "SensorReading_counts": -466757,
+                "ZPosition_mm": 218.25
+            },
+            {
+                "GaugeForce_N": -28.733333333333334,
+                "SensorReading_counts": -471152,
+                "ZPosition_mm": 218.3
+            },
+            {
+                "GaugeForce_N": -30.333333333333332,
+                "SensorReading_counts": -475651,
+                "ZPosition_mm": 218.35
+            },
+            {
+                "GaugeForce_N": -32.13333333333333,
+                "SensorReading_counts": -480820,
+                "ZPosition_mm": 218.4
+            },
+            {
+                "GaugeForce_N": -34.53333333333333,
+                "SensorReading_counts": -487480,
+                "ZPosition_mm": 218.45
+            },
+            {
+                "GaugeForce_N": -36.93333333333333,
+                "SensorReading_counts": -494456,
+                "ZPosition_mm": 218.5
+            },
+            {
+                "GaugeForce_N": -39.266666666666666,
+                "SensorReading_counts": -501011,
+                "ZPosition_mm": 218.55
+            },
+            {
+                "GaugeForce_N": -41.46666666666667,
+                "SensorReading_counts": -507097,
+                "ZPosition_mm": 218.6
+            },
+            {
+                "GaugeForce_N": -43.73333333333333,
+                "SensorReading_counts": -513575,
+                "ZPosition_mm": 218.65
+            },
+            {
+                "GaugeForce_N": -46.13333333333333,
+                "SensorReading_counts": -520112,
+                "ZPosition_mm": 218.7
+            },
+            {
+                "GaugeForce_N": -48.53333333333333,
+                "SensorReading_counts": -527039,
+                "ZPosition_mm": 218.75
+            },
+            {
+                "GaugeForce_N": -50.93333333333334,
+                "SensorReading_counts": -533361,
+                "ZPosition_mm": 218.8
+            },
+            {
+                "GaugeForce_N": -54.6,
+                "SensorReading_counts": -543869,
+                "ZPosition_mm": 218.85
+            },
+            {
+                "GaugeForce_N": -60.06666666666666,
+                "SensorReading_counts": -559658,
+                "ZPosition_mm": 218.9
+            },
+            {
+                "GaugeForce_N": -66.93333333333334,
+                "SensorReading_counts": -578664,
+                "ZPosition_mm": 218.95
+            },
+            {
+                "GaugeForce_N": -75.06666666666666,
+                "SensorReading_counts": -601318,
+                "ZPosition_mm": 219
+            },
+            {
+                "GaugeForce_N": -83.53333333333333,
+                "SensorReading_counts": -625356,
+                "ZPosition_mm": 219.05
+            },
+            {
+                "GaugeForce_N": -93.0,
+                "SensorReading_counts": -651907,
+                "ZPosition_mm": 219.1
+            },
+            {
+                "GaugeForce_N": -100.93333333333334,
+                "SensorReading_counts": -673756,
+                "ZPosition_mm": 219.15
+            },
+            {
+                "GaugeForce_N": -109.0,
+                "SensorReading_counts": -696693,
+                "ZPosition_mm": 219.2
+            },
+            {
+                "GaugeForce_N": -119.26666666666667,
+                "SensorReading_counts": -725637,
+                "ZPosition_mm": 219.25
+            },
+            {
+                "GaugeForce_N": -130.8,
+                "SensorReading_counts": -757512,
+                "ZPosition_mm": 219.3
+            },
+            {
+                "GaugeForce_N": -141.73333333333335,
+                "SensorReading_counts": -788374,
+                "ZPosition_mm": 219.35
+            },
+            {
+                "GaugeForce_N": -151.26666666666665,
+                "SensorReading_counts": -815213,
+                "ZPosition_mm": 219.4
+            },
+            {
+                "GaugeForce_N": -162.66666666666666,
+                "SensorReading_counts": -847120,
+                "ZPosition_mm": 219.45
+            },
+            {
+                "GaugeForce_N": -173.53333333333333,
+                "SensorReading_counts": -877562,
+                "ZPosition_mm": 219.5
+            },
+            {
+                "GaugeForce_N": -181.9333333333333,
+                "SensorReading_counts": -900999,
+                "ZPosition_mm": 219.55
+            },
+            {
+                "GaugeForce_N": -186.0,
+                "SensorReading_counts": -912623,
+                "ZPosition_mm": 219.6
+            },
+            {
+                "GaugeForce_N": -192.13333333333333,
+                "SensorReading_counts": -929308,
+                "ZPosition_mm": 219.65
+            },
+            {
+                "GaugeForce_N": -200.20000000000002,
+                "SensorReading_counts": -952133,
+                "ZPosition_mm": 219.7
+            }
+        ],
+        "Release": [
+            {
+                "GaugeForce_N": -184.33333333333334,
+                "SensorReading_counts": -907635,
+                "ZPosition_mm": 219.65
+            },
+            {
+                "GaugeForce_N": -163.33333333333334,
+                "SensorReading_counts": -848713,
+                "ZPosition_mm": 219.6
+            },
+            {
+                "GaugeForce_N": -143.2,
+                "SensorReading_counts": -792227,
+                "ZPosition_mm": 219.55
+            },
+            {
+                "GaugeForce_N": -123.40000000000002,
+                "SensorReading_counts": -736289,
+                "ZPosition_mm": 219.5
+            },
+            {
+                "GaugeForce_N": -104.40000000000002,
+                "SensorReading_counts": -683243,
+                "ZPosition_mm": 219.45
+            },
+            {
+                "GaugeForce_N": -86.13333333333333,
+                "SensorReading_counts": -632027,
+                "ZPosition_mm": 219.4
+            },
+            {
+                "GaugeForce_N": -69.8,
+                "SensorReading_counts": -585775,
+                "ZPosition_mm": 219.35
+            },
+            {
+                "GaugeForce_N": -55.0,
+                "SensorReading_counts": -544795,
+                "ZPosition_mm": 219.3
+            },
+            {
+                "GaugeForce_N": -47.800000000000004,
+                "SensorReading_counts": -524251,
+                "ZPosition_mm": 219.25
+            },
+            {
+                "GaugeForce_N": -44.666666666666664,
+                "SensorReading_counts": -515448,
+                "ZPosition_mm": 219.2
+            },
+            {
+                "GaugeForce_N": -41.53333333333333,
+                "SensorReading_counts": -506648,
+                "ZPosition_mm": 219.15
+            },
+            {
+                "GaugeForce_N": -39.4,
+                "SensorReading_counts": -500476,
+                "ZPosition_mm": 219.1
+            },
+            {
+                "GaugeForce_N": -36.8,
+                "SensorReading_counts": -493568,
+                "ZPosition_mm": 219.05
+            },
+            {
+                "GaugeForce_N": -34.4,
+                "SensorReading_counts": -486340,
+                "ZPosition_mm": 219
+            },
+            {
+                "GaugeForce_N": -32.199999999999996,
+                "SensorReading_counts": -480497,
+                "ZPosition_mm": 218.95
+            },
+            {
+                "GaugeForce_N": -29.866666666666664,
+                "SensorReading_counts": -474105,
+                "ZPosition_mm": 218.9
+            },
+            {
+                "GaugeForce_N": -27.866666666666664,
+                "SensorReading_counts": -468069,
+                "ZPosition_mm": 218.85
+            },
+            {
+                "GaugeForce_N": -25.333333333333332,
+                "SensorReading_counts": -461316,
+                "ZPosition_mm": 218.8
+            },
+            {
+                "GaugeForce_N": -23.133333333333336,
+                "SensorReading_counts": -455183,
+                "ZPosition_mm": 218.75
+            },
+            {
+                "GaugeForce_N": -21.0,
+                "SensorReading_counts": -449198,
+                "ZPosition_mm": 218.7
+            },
+            {
+                "GaugeForce_N": -18.8,
+                "SensorReading_counts": -443260,
+                "ZPosition_mm": 218.65
+            },
+            {
+                "GaugeForce_N": -17.0,
+                "SensorReading_counts": -438026,
+                "ZPosition_mm": 218.6
+            },
+            {
+                "GaugeForce_N": -15.0,
+                "SensorReading_counts": -432482,
+                "ZPosition_mm": 218.55
+            },
+            {
+                "GaugeForce_N": -13.133333333333333,
+                "SensorReading_counts": -427472,
+                "ZPosition_mm": 218.5
+            },
+            {
+                "GaugeForce_N": -11.4,
+                "SensorReading_counts": -422011,
+                "ZPosition_mm": 218.45
+            },
+            {
+                "GaugeForce_N": -9.266666666666667,
+                "SensorReading_counts": -416696,
+                "ZPosition_mm": 218.4
+            },
+            {
+                "GaugeForce_N": -7.400000000000001,
+                "SensorReading_counts": -411413,
+                "ZPosition_mm": 218.35
+            },
+            {
+                "GaugeForce_N": -5.599999999999999,
+                "SensorReading_counts": -406480,
+                "ZPosition_mm": 218.3
+            },
+            {
+                "GaugeForce_N": -3.8666666666666667,
+                "SensorReading_counts": -401691,
+                "ZPosition_mm": 218.25
+            },
+            {
+                "GaugeForce_N": -2.533333333333333,
+                "SensorReading_counts": -398123,
+                "ZPosition_mm": 218.2
+            },
+            {
+                "GaugeForce_N": -1.8,
+                "SensorReading_counts": -395822,
+                "ZPosition_mm": 218.15
+            },
+            {
+                "GaugeForce_N": 0.0,
+                "SensorReading_counts": -389917,
+                "ZPosition_mm": 218.1
+            }
+        ]
+    },
+    "version": "0.0.1-6671d0b46"
+}

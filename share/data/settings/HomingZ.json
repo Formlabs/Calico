@@ -1,0 +1,158 @@
+{
+    "tasks": [
+        {
+            "task": "MCUClear",
+            "axes": "XZ"
+        },
+        {
+            "comment": "Disable x encoder to allow recovery",
+            "task": "MCUSet",
+            "axis": "X",
+            "key": "X_ENCODER_ENABLE",
+            "value": 0
+        },
+        {
+            "comment": "Set Z limit switch to stop Z axis",
+            "task": "MCUSet",
+            "axis": "Z",
+            "key": "Z_LIMIT_BEHAVIOR",
+            "value": 1,
+            "start": true
+        },
+        {
+            "task": "MCURecover",
+            "axes": "XZ"
+        },
+        {
+            "task": "RetryUntilSuccessful",
+            "tasks":[
+                {
+                    "comment": "Slowly move towards Z limit switch",
+                    "task": "MCURelativeMove",
+                    "axis": "Z",
+                    "distance_mm": [
+                        1,
+                        5
+                    ],
+                    "max_velocity_mmps": [
+                        0.5,
+                        2
+                    ],
+                    "max_acceleration_mmps2": 30,
+                    "max_jerk_mmps3": 1e9,
+                    "start": true,
+                    "block": true,
+                    "interrupt": true
+                },
+                {
+                    "comment": "Hit Z limit switch",
+                    "task": "MCURelativeMove",
+                    "axis": "Z",
+                    "distance_mm": [
+                        400
+                    ],
+                    "max_velocity_mmps": [
+                        20
+                    ],
+                    "max_acceleration_mmps2": 30,
+                    "max_jerk_mmps3": 1e9,
+                    "start": true,
+                    "block": true,
+                    "interrupt": true
+                }
+            ],
+            "num_attempts": 5
+        },
+        {
+            "comment": "Set Z limit switch to ignore",
+            "task": "MCUSet",
+            "axis": "Z",
+            "key": "Z_LIMIT_BEHAVIOR",
+            "value": 0,
+            "start": true
+        },
+        {
+            "comment": "0.5mm move past Z limit switch",
+            "task": "MCURelativeMove",
+            "axis": "Z",
+            "distance_mm": 0.5,
+            "max_velocity_mmps": 10,
+            "max_acceleration_mmps2": 300,
+            "max_jerk_mmps3": 1e9,
+            "start": true
+        },
+        {
+            "comment": "Check if Z limit switch is triggered",
+            "task": "MCUVerifyGPIO",
+            "value": true,
+            "pin_name": "z_limit",
+            "message": "Z limit switch not triggered after initial homing move."
+        },
+        {
+            "comment": "Back off Z",
+            "task": "MCURelativeMove",
+            "axis": "Z",
+            "distance_mm": -6.5,
+            "max_velocity_mmps": 10,
+            "max_acceleration_mmps2": 300,
+            "max_jerk_mmps3": 1e9,
+            "start": true
+        },
+        {
+            "comment": "Check if Z limit switch is triggered",
+            "task": "MCUVerifyGPIO",
+            "value": false,
+            "pin_name": "z_limit",
+            "message": "Failed to move off the Z limit switch."
+        },
+        {
+            "comment": "Set Z limit switch to stop Z axis",
+            "task": "MCUSet",
+            "axis": "Z",
+            "key": "Z_LIMIT_BEHAVIOR",
+            "value": 1,
+            "start": true
+        },
+        {
+            "comment": "Re-approach Z",
+            "task": "MCURelativeMove",
+            "axis": "Z",
+            "distance_mm": 10,
+            "max_velocity_mmps": 5,
+            "max_acceleration_mmps2": 300,
+            "max_jerk_mmps3": 1e9,
+            "start": true
+        },
+        {
+            "comment": "Set Z position to ZLimit height",
+            "task": "MCUSetPosition",
+            "axis": "Z",
+            "pos_mm": "z_limit_mm"
+        },
+        {
+            "comment": "Set Z limit switch to ignore",
+            "task": "MCUSet",
+            "axis": "Z",
+            "key": "Z_LIMIT_BEHAVIOR",
+            "value": 0,
+            "start": true
+        },
+        {
+            "comment": "0.5mm move past Z limit switch",
+            "task": "MCURelativeMove",
+            "axis": "Z",
+            "distance_mm": 0.5,
+            "max_velocity_mmps": 20,
+            "max_acceleration_mmps2": 300,
+            "max_jerk_mmps3": 1e9,
+            "start": true
+        },
+        {
+            "comment": "Check if Z limit switch is triggered",
+            "task": "MCUVerifyGPIO",
+            "value": true,
+            "pin_name": "z_limit",
+            "message": "Z limit switch not triggered after homing."
+        }
+    ]
+}

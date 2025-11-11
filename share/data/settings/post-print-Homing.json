@@ -1,0 +1,143 @@
+{
+    "tasks": [
+        {
+            "task": "MCUClear",
+            "axes": "XZ"
+        },
+        {
+            "comment": "Disable x encoder to allow recovery",
+            "task": "MCUSet",
+            "axis": "X",
+            "key": "X_ENCODER_ENABLE",
+            "value": 0
+        },
+        {
+            "comment": "Set Z limit switch to stop Z axis",
+            "task": "MCUSet",
+            "axis": "Z",
+            "key": "Z_LIMIT_BEHAVIOR",
+            "value": 1,
+            "start": true
+        },
+        {
+            "task": "MCURecover",
+            "axes": "XZ"
+        },
+        {
+            "task": "RetryUntilSuccessful",
+            "tasks" : [
+                {
+                    "comment": "Slowly move towards Z limit switch",
+                    "task": "MCURelativeMove",
+                    "axis": "Z",
+                    "distance_mm": [
+                        1,
+                        6
+                    ],
+                    "max_velocity_mmps": [
+                        0.5,
+                        2
+                    ],
+                    "max_acceleration_mmps2": 30,
+                    "max_jerk_mmps3": 1e9,
+                    "start": true,
+                    "block": true,
+                    "interrupt": true
+                },
+                {
+                    "comment": "Reduce Z motor current for fast moves",
+                    "task": "MCUSet",
+                    "axis": "Z",
+                    "key": "Z_MOTOR_CURRENT",
+                    "value": 1.2
+                },
+                {
+                    "axis": "Z",
+                    "block": true,
+                    "comment": "Hit Z limit switch",
+                    "max_acceleration_mmps2": [
+                        100
+                    ],
+                    "max_jerk_mmps3": [
+                        1000000000
+                    ],
+                    "max_velocity_mmps": [
+                        20
+                    ],
+                    "position_mm": [
+                        999999
+                    ],
+                    "start": true,
+                    "interrupt": true,
+                    "task": "MCUAbsoluteMove"
+                }
+            ],
+            "num_attempts":5
+        },
+        {
+            "comment": "Reset Z motor current",
+            "task": "MCUSet",
+            "axis": "Z",
+            "key": "Z_MOTOR_CURRENT",
+            "value": 2.0
+        },
+        {
+            "comment": "Set Z limit switch to ignore",
+            "task": "MCUSet",
+            "axis": "Z",
+            "key": "Z_LIMIT_BEHAVIOR",
+            "value": 0,
+            "start": true
+        },
+        {
+            "comment": "Back off Z",
+            "task": "MCURelativeMove",
+            "axis": "Z",
+            "distance_mm": -10,
+            "max_velocity_mmps": 20,
+            "max_acceleration_mmps2": 300,
+            "max_jerk_mmps3": 1e9,
+            "start": true
+        },
+        {
+            "comment": "Set Z limit switch to stop Z axis",
+            "task": "MCUSet",
+            "axis": "Z",
+            "key": "Z_LIMIT_BEHAVIOR",
+            "value": 1,
+            "start": true
+        },
+        {
+            "comment": "Re-approach Z",
+            "task": "MCURelativeMove",
+            "axis": "Z",
+            "distance_mm": 10,
+            "max_velocity_mmps": 10,
+            "max_acceleration_mmps2": 300,
+            "max_jerk_mmps3": 1e9,
+            "start": true
+        },
+        {
+            "comment": "Set Z limit switch to ignore",
+            "task": "MCUSet",
+            "axis": "Z",
+            "key": "Z_LIMIT_BEHAVIOR",
+            "value": 0,
+            "start": true
+        },
+        {
+            "comment": "0.5mm move past Z limit switch",
+            "task": "MCURelativeMove",
+            "axis": "Z",
+            "distance_mm": 0.5,
+            "max_velocity_mmps": 20,
+            "max_acceleration_mmps2": 300,
+            "max_jerk_mmps3": 1e9,
+            "start": true
+        },
+        {
+            "task": "MCUGoToWholeStep",
+            "axes": "Z"
+        }
+    ]
+}
